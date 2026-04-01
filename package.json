@@ -1,0 +1,11 @@
+{
+  "name": "lobsterboard",
+  "version": "1.0.0",
+  "description": "Self-hosted drag-and-drop dashboard builder with live system monitoring",
+  "main": "server.cjs",
+  "scripts": {
+    "start": "node server.cjs"
+  },
+  "keywords": ["dashboard", "self-hosted", "monitoring"],
+  "license": "BSL-1.1"
+}
